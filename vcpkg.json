@@ -1,0 +1,9 @@
+{
+  "name" : "foggyimagedetector",
+  "version-string" : "1.0.0",
+  "builtin-baseline" : "7f72968b2eade09834ace240350d6ab41e38cacb",
+  "dependencies" : [ {
+    "name" : "opencv4",
+    "version>=" : "4.8.0#21"
+  } ]
+}
